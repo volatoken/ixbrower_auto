@@ -1,0 +1,18 @@
+{
+  "name": "example-form-site",
+  "target_url": "https://example.com/form",
+  "stable_wait_selectors": [
+    "form",
+    "input[name='email']"
+  ],
+  "success_selectors": [
+    ".success",
+    "[role='status']"
+  ],
+  "error_selectors": [
+    ".error",
+    ".field-error",
+    "[aria-invalid='true']",
+    "[role='alert']"
+  ]
+}

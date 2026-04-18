@@ -1,0 +1,3 @@
+"profile_id","target_url","email"
+"115","data:text/html,%3Chtml%3E%3Cbody%3E%3Cform%3E%3Cinput%20name%3D%22email%22%20/%3E%3Cbutton%20type%3D%22submit%22%3ESubmit%3C/button%3E%3C/form%3E%3C/body%3E%3C/html%3E","team1@example.com"
+"116","data:text/html,%3Chtml%3E%3Cbody%3E%3Cform%3E%3Cinput%20name%3D%22email%22%20/%3E%3Cbutton%20type%3D%22submit%22%3ESubmit%3C/button%3E%3C/form%3E%3C/body%3E%3C/html%3E","team2@example.com"

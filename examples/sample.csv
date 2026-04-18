@@ -1,0 +1,4 @@
+target_url,first_name,email,phone
+https://example.com/form,Alice,alice@example.com,123456789
+https://example.com/form,__FAIL_LOCATOR__,bob@example.com,987654321
+https://example.com/form,Charlie,__DOM_CHANGED__,555111222
